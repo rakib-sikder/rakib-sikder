@@ -20,13 +20,15 @@ I build production-ready web apps, AI-powered tools, and browser automation/exte
 
 | Project | Stack | Description |
 |---|---|---|
-| [Bistro Boss](https://github.com/rakib-sikder/bistro_boss) | React, Node.js, MongoDB | Full-stack restaurant management platform |
-| [Car Rental System](https://github.com/rakib-sikder/Car-Rental-Front-End) | React, Node.js | Vehicle booking & rental management app |
-| [Gaming Review Site](https://github.com/rakib-sikder/Gaming-Review-Front-Site) | React, Node.js | Platform for browsing and reviewing games |
-| [Yaka Arrow Mouse Trail](https://github.com/rakib-sikder/Yaka_Arrow_mouse_trail) | Python, PyQt6 | Smooth multi-monitor cursor trail with spline-smoothed animation |
-| [AI Journey](https://github.com/rakib-sikder/ai-journey) | Python | Ongoing AI/ML learning log — from fundamentals to real-world models |
+| [LeadPilot](https://github.com/rakib-sikder/ai-lead-triage-agent) — [live](https://ai-lead-triage-agent.vercel.app) | Next.js, Claude | AI agent that classifies leads and conditionally drafts replies |
+| [DocChat](https://github.com/rakib-sikder/ai-doc-chat) — [live](https://ai-doc-chat-ecru.vercel.app) | Next.js, Transformers.js, Claude | RAG document Q&A with local embeddings |
+| [ai-chat-widget](https://github.com/rakib-sikder/ai-chat-widget) — [live](https://ai-chat-widget-chi.vercel.app) | Vanilla JS, Claude | Embeddable, multi-tenant AI chat widget (one script tag) |
+| [Orbit](https://github.com/rakib-sikder/animation-showcase) — [live](https://animation-showcase-five.vercel.app) | GSAP, Framer Motion | Motion-design showcase — pinned scroll sections, animated counters |
+| [AI Page Extractor](https://github.com/rakib-sikder/ai-page-extractor) | Manifest V3, Claude | Chrome extension: extract structured data from any page via AI |
+| [Slotwise](https://github.com/rakib-sikder/slotwise-booking) — [live](https://slotwise-booking.vercel.app) | Next.js | Booking SaaS with real availability/scheduling logic |
+| [Fieldstone](https://github.com/rakib-sikder/fieldstone-shop) — [live](https://fieldstone-shop.vercel.app) | Next.js | E-commerce demo — catalog, cart, server-validated checkout |
 
-*(More AI, automation, and animation-focused projects in progress — this list is actively growing.)*
+*(Older projects like [Bistro Boss](https://github.com/rakib-sikder/bistro_boss) and [AI Journey](https://github.com/rakib-sikder/ai-journey) are still up — this list just highlights the latest work.)*
 
 ---
 
@@ -35,7 +37,7 @@ I build production-ready web apps, AI-powered tools, and browser automation/exte
 - 📧 **Email:** sikdersmail@gmail.com
 - 💼 **LinkedIn:** [linkedin.com/in/rakibul-hasan-us](https://www.linkedin.com/in/rakibul-hasan-us/)
 - 🐦 **X (Twitter):** [@Rakibsikder27](https://x.com/Rakibsikder27)
-- 🌐 **Portfolio:** [portfolio-gamma-sable-25.vercel.app](https://portfolio-gamma-sable-25.vercel.app/)
+- 🌐 **Portfolio:** [portfolio-v2-gamma-flax-87.vercel.app](https://portfolio-v2-gamma-flax-87.vercel.app)
 
 ---
 
