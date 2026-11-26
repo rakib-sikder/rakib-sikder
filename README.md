@@ -1,64 +1,54 @@
 <a href="https://moonlab.space"><img src="banner.png" alt="Moonlab: I build the systems that run your business after hours." width="100%"></a>
 
-# Hi, I'm Rakib 👋
+<p>
+  <a href="https://moonlab.space"><img src="https://img.shields.io/badge/moonlab.space-0b0c0f?style=flat-square" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/rakibul-hasan-us/"><img src="https://img.shields.io/badge/LinkedIn-0b0c0f?style=flat-square" alt="LinkedIn"></a>
+  <a href="mailto:hello@moonlab.space"><img src="https://img.shields.io/badge/hello@moonlab.space-0b0c0f?style=flat-square" alt="Email"></a>
+  <a href="https://cal.com/rakibulhasan-us/free-automation-audit"><img src="https://img.shields.io/badge/Book_a_free_audit-f5b24e?style=flat-square" alt="Book a free audit"></a>
+</p>
 
-**Founder & CEO at [Moonlab](https://moonlab.space) | Full-Stack Developer | AI/Automation (React, Next.js, Node.js)**
+### Rakibul Hasan
+**Founder & CEO, [Moonlab](https://moonlab.space)** · Full-stack developer · Dhaka, Bangladesh
 
-I build production-ready web apps, AI-powered tools and automation for small businesses in the US and UK, with a focus on clean UX and systems that keep running after hours.
+I build AI automation, websites and web apps for small businesses in the US and UK. My focus is the work that sits between a company's tools: lead follow-up, bookings, support replies, reporting. I automate it so it runs on its own, inside the client's own accounts.
 
----
+Client work is managed under the **[moonlab-space](https://github.com/moonlab-space)** organization. This account holds my personal projects and demos.
 
-## 🌙 Moonlab
+<br>
 
-I run **[Moonlab](https://moonlab.space)**, an IT firm for small businesses: AI automation, websites, web apps and design. Fixed prices, built in the client's own accounts, and the client owns everything.
+#### Stack
 
-- 🏢 **Organization:** [github.com/moonlab-space](https://github.com/moonlab-space)
-- 📅 **Free 30-minute audit:** [book a time](https://cal.com/rakibulhasan-us/free-automation-audit)
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright">
+  <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API">
+</p>
 
----
+<br>
 
-## 🚀 What I Do
+#### Selected work
 
-- 🌐 **Full-Stack Web:** React, Next.js, Node.js, TypeScript, Tailwind CSS, Cloudflare Workers, Postgres, MongoDB
-- 🤖 **AI/Automation:** LLM integration (Claude, Gemini, Groq), RAG pipelines, AI chatbots/agents, workflow automation
-- ✨ **Interactive/Motion UI:** Framer Motion, GSAP, scroll-driven experiences
-- 🧩 **Browser Automation:** Playwright, Chrome extensions (Manifest V3), scraping tools
-- 🔧 **Tools:** Git, GitHub, VS Code, Figma, Vercel, Cloudflare
-
----
-
-## 📂 Featured Projects
-
-| Project | Stack | Description |
+| Project | What it is | Stack |
 |---|---|---|
-| [Moonlab website](https://github.com/moonlab-space/moonlabs) · [live](https://moonlab.space) | Next.js, Cloudflare Workers, D1 | Agency site with client portal, AI intake assistant and payments |
-| **LeadPilot** (private) | Python, Playwright, AI | My own lead automation system: collects leads, writes and sends the first message, runs 24/7 on a server |
-| [Lead Triage Agent](https://github.com/rakib-sikder/ai-lead-triage-agent) · [live](https://ai-lead-triage-agent.vercel.app) | Next.js, Claude | AI agent that classifies leads and conditionally drafts replies |
-| [DocChat](https://github.com/rakib-sikder/ai-doc-chat) · [live](https://ai-doc-chat-ecru.vercel.app) | Next.js, Transformers.js, Claude | RAG document Q&A with local embeddings |
-| [ai-chat-widget](https://github.com/rakib-sikder/ai-chat-widget) · [live](https://ai-chat-widget-chi.vercel.app) | Vanilla JS, Claude | Embeddable, multi-tenant AI chat widget (one script tag) |
-| [AI Page Extractor](https://github.com/rakib-sikder/ai-page-extractor) | Manifest V3, Claude | Chrome extension: extract structured data from any page via AI |
-| [Slotwise](https://github.com/rakib-sikder/slotwise-booking) · [live](https://slotwise-booking.vercel.app) | Next.js | Booking SaaS with real availability/scheduling logic |
-| [Fieldstone](https://github.com/rakib-sikder/fieldstone-shop) · [live](https://fieldstone-shop.vercel.app) | Next.js | E-commerce demo: catalog, cart, server-validated checkout |
-| [PixelVerse](https://github.com/rakib-sikder/pixelverse) | Next.js, WebAssembly | Image converter and compressor that runs fully in the browser |
+| **[Moonlab](https://moonlab.space)** · [source](https://github.com/moonlab-space/moonlabs) | Company site with client portal, AI intake assistant, approvals and encrypted secrets | Next.js, Cloudflare Workers, D1 |
+| **LeadPilot** · private | Lead automation in daily use: collects leads, writes and sends the first message, runs 24/7 with a standby server | Python, Playwright, LLMs |
+| **[Lead Triage Agent](https://github.com/rakib-sikder/ai-lead-triage-agent)** · [demo](https://ai-lead-triage-agent.vercel.app) | Classifies and scores leads, drafts replies only when worth it | Next.js, Claude |
+| **[DocChat](https://github.com/rakib-sikder/ai-doc-chat)** · [demo](https://ai-doc-chat-ecru.vercel.app) | Document Q&A with local embeddings and cited answers | Next.js, Transformers.js |
+| **[AI Chat Widget](https://github.com/rakib-sikder/ai-chat-widget)** · [demo](https://ai-chat-widget-chi.vercel.app) | Embeddable multi-tenant chat widget, one script tag | JavaScript, Claude |
+| **[Slotwise](https://github.com/rakib-sikder/slotwise-booking)** · [demo](https://slotwise-booking.vercel.app) | Booking app with real availability and scheduling rules | Next.js |
+| **[AI Page Extractor](https://github.com/rakib-sikder/ai-page-extractor)** | Chrome extension that turns any page into structured data | Manifest V3 |
+| **[PixelVerse](https://github.com/rakib-sikder/pixelverse)** | Image converter and compressor that runs fully in the browser | Next.js, WebAssembly |
 
-*(Older projects like [Bistro Boss](https://github.com/rakib-sikder/bistro_boss) and [AI Journey](https://github.com/rakib-sikder/ai-journey) are still up. This list just highlights the latest work.)*
+<br>
 
----
+#### Working with Moonlab
 
-## 📫 Connect with Me
-
-- 📧 **Email:** hello@moonlab.space
-- 🌙 **Moonlab:** [moonlab.space](https://moonlab.space)
-- 💼 **LinkedIn:** [linkedin.com/in/rakibul-hasan-us](https://www.linkedin.com/in/rakibul-hasan-us/) · [Moonlab page](https://www.linkedin.com/company/moonlab-space/)
-- 🐦 **X (Twitter):** [@Rakibsikder27](https://x.com/Rakibsikder27)
-- 🌐 **Portfolio:** [portfolio-v2-gamma-flax-87.vercel.app](https://portfolio-v2-gamma-flax-87.vercel.app)
-
----
-
-## 📈 GitHub Stats
-
-![Rakib's GitHub stats](https://github-readme-stats.vercel.app/api?username=rakib-sikder&show_icons=true&hide_border=true&bg_color=0b0c0f&title_color=f5b24e&icon_color=f5b24e&text_color=ece6d8)
-
----
-
-Have something repetitive eating your week? [Book a free audit](https://cal.com/rakibulhasan-us/free-automation-audit) or email hello@moonlab.space. 🚀
+Fixed price agreed before work starts · built in your own accounts · you own everything we build.
+Start with a **[free 30-minute audit](https://cal.com/rakibulhasan-us/free-automation-audit)**, or write to **hello@moonlab.space**.
